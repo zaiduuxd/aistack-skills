@@ -81,3 +81,6 @@ Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 - **Every other skill, and everything in `upstream/`, keeps its original licence.** Check the `LICENSE` file in the skill's folder before you reuse it. [CREDITS.md](CREDITS.md) lists the authors.
 
 Some skills are linked instead of copied, because their licence doesn't allow it or they are apps rather than skills. If you are an author and want your skill changed or removed, [open an issue](https://github.com/Sandipxg/aistack-skills/issues/new/choose).
+
+For where skills are installed for each agent, and how to check or remove one, see [Where skills go for each agent](docs/where-skills-go.md).
+
